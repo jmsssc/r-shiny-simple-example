@@ -1,0 +1,10 @@
+name: r-basic-ggploy-demo
+title:
+username: jamesb
+account: jamesb
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019c716b-0cdf-2644-2c72-ff259688aa8f
+bundleId:
+url: https://connect.posit.cloud/jamesb/content/019c716b-0cdf-2644-2c72-ff259688aa8f
+version: 1
